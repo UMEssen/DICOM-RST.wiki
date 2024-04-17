@@ -1,10 +1,8 @@
-# DICOMweb Services
-
-## QIDO-RS
+# QIDO-RS
 TODO
 
-## WADO-RS
+# WADO-RS
 TODO
 
-## STOW-RS
+# STOW-RS
 TODO
