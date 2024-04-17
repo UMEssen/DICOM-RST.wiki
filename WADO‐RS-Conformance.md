@@ -1,4 +1,4 @@
-# Retrieve DICOM objects (WADO-RS)
+# Retrieve Transaction
 
 https://www.dicomstandard.org/using/dicomweb/retrieve-wado-rs-and-wado-uri
 
